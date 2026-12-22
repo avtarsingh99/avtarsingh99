@@ -73,7 +73,19 @@ I'm a **Frontend Developer** passionate about building user-centric, scalable we
 
 ## 🎯 Featured Projects
 
-### 1. **EpiCred** — Fintech Loan Comparison Platform
+### 1. **EpiScholar** — Study Abroad Platform
+🔗 **Live:** [www.epischolar.com](https://www.epischolar.com)
+
+- 🔍 **Search & Discovery UX** — Redesigned search filters and program listing through responsive wireframing
+- 📊 **IA Restructuring**: Consolidated 6 top-level menus → 3 grouped categories (card-sorting research with 15 participants)
+- 📈 **Results**: **22% increase** in first-result click-through rate for 5,000+ students
+- 💬 **Engagement**: **18% boost** in session engagement through improved navigation
+
+**Tech Stack:** React/NextJS, Redux, Tailwind CSS, RTK Query, Figma
+
+---
+
+### 2. **EpiCred** — Fintech Loan Comparison Platform
 🔗 **Live:** [www.epicred.in](https://www.epicred.in)
 
 - 🎨 **Component-based UI redesign** for loan comparison and application platform
@@ -83,18 +95,6 @@ I'm a **Frontend Developer** passionate about building user-centric, scalable we
 - ⏱️ **Efficiency**: Reduced design-to-dev handoff time by **35%**
 
 **Tech Stack:** React, Redux, Tailwind CSS, Figma, RTK Query
-
----
-
-### 2. **EpiScholar** — Study Abroad Platform
-🔗 **Live:** [www.epischolar.com](https://www.epischolar.com)
-
-- 🔍 **Search & Discovery UX** — Redesigned search filters and program listing through responsive wireframing
-- 📊 **IA Restructuring**: Consolidated 6 top-level menus → 3 grouped categories (card-sorting research with 15 participants)
-- 📈 **Results**: **22% increase** in first-result click-through rate for 5,000+ students
-- 💬 **Engagement**: **18% boost** in session engagement through improved navigation
-
-**Tech Stack:** React, Responsive Design, User Research, Figma
 
 ---
 
